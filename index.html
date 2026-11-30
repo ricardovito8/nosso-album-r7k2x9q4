@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+<title>O nosso álbum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F1EEF4; --surface:#FFFFFF; --ink:#1E1A2B; --muted:#5B5670; --line:#D9D4E2;
+  --accent:#3B3FB6; --accent-ink:#FFFFFF; --shadow:0 1px 2px rgba(30,26,43,.08),0 8px 24px rgba(30,26,43,.10);
+  --hand:#2E2A3D;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#15131D; --surface:#F4F1EA; --ink:#EDEAF4; --muted:#A9A4BC; --line:#2E2A3D;
+    --accent:#9EA2FF; --accent-ink:#15131D; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.45);
+    --hand:#2E2A3D; color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 80px}
+header{margin-bottom:28px}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(44px,8vw,76px);line-height:1;margin:0;letter-spacing:-.5px}
+.sub{margin:10px 0 0;color:var(--muted);font-size:16px}
+.video-card{background:var(--surface);box-shadow:var(--shadow);border-radius:14px;overflow:hidden;margin:8px 0 40px}
+.video-card video{display:block;width:100%;max-height:min(80dvh,820px);background:#0E0C16;object-fit:contain}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:28px 24px}
+.tile{all:unset;display:block;cursor:pointer;background:var(--surface);padding:12px 12px 14px;box-shadow:var(--shadow);border-radius:3px;transform:rotate(var(--tilt,0deg));transition:transform .2s ease}
+.tile:hover,.tile:focus-visible{transform:rotate(0deg) translateY(-3px)}
+.tile img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#D9D4E2}
+.tile:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+dialog{border:0;padding:0;background:transparent;max-width:min(960px,100vw - 24px);width:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(14,12,22,.82)}
+.lb{background:var(--paper);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;max-height:calc(100dvh - 32px)}
+.lb-img{background:#0E0C16;display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:200px}
+.lb-img img{max-width:100%;max-height:78dvh;display:block;object-fit:contain}
+.lb-body{padding:14px 18px 18px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.btn{font:inherit;font-weight:600;font-size:15px;border-radius:999px;padding:10px 18px;min-height:44px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}.tile{padding:8px 8px 10px}.wrap{padding:28px 14px 64px}}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="titles">
+      <h1>O nosso álbum</h1>
+      <p class="sub">70 fotografias, e o filme delas.</p>
+    </div>
+  </header>
+  <div class="video-card">
+    <video controls playsinline preload="metadata" poster="001.jpg" title="O nosso álbum">
+      <source src="nosso-album.mp4" type="mp4">
+    </video>
+  </div>
+  <div class="grid">
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="001.jpg" data-id="001" aria-label="Foto 1"><img src="001.jpg" alt="Foto 1" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="002.jpg" data-id="002" aria-label="Foto 2"><img src="002.jpg" alt="Foto 2" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="003.jpg" data-id="003" aria-label="Foto 3"><img src="003.jpg" alt="Foto 3" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="004.jpg" data-id="004" aria-label="Foto 4"><img src="004.jpg" alt="Foto 4" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="005.jpg" data-id="005" aria-label="Foto 5"><img src="005.jpg" alt="Foto 5" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="006.jpg" data-id="006" aria-label="Foto 6"><img src="006.jpg" alt="Foto 6" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="007.jpg" data-id="007" aria-label="Foto 7"><img src="007.jpg" alt="Foto 7" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="008.jpg" data-id="008" aria-label="Foto 8"><img src="008.jpg" alt="Foto 8" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="009.jpg" data-id="009" aria-label="Foto 9"><img src="009.jpg" alt="Foto 9" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="010.jpg" data-id="010" aria-label="Foto 10"><img src="010.jpg" alt="Foto 10" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="011.jpg" data-id="011" aria-label="Foto 11"><img src="011.jpg" alt="Foto 11" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="012.jpg" data-id="012" aria-label="Foto 12"><img src="012.jpg" alt="Foto 12" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="013.jpg" data-id="013" aria-label="Foto 13"><img src="013.jpg" alt="Foto 13" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="014.jpg" data-id="014" aria-label="Foto 14"><img src="014.jpg" alt="Foto 14" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="015.jpg" data-id="015" aria-label="Foto 15"><img src="015.jpg" alt="Foto 15" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="016.jpg" data-id="016" aria-label="Foto 16"><img src="016.jpg" alt="Foto 16" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="017.jpg" data-id="017" aria-label="Foto 17"><img src="017.jpg" alt="Foto 17" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="018.jpg" data-id="018" aria-label="Foto 18"><img src="018.jpg" alt="Foto 18" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="019.jpg" data-id="019" aria-label="Foto 19"><img src="019.jpg" alt="Foto 19" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="020.jpg" data-id="020" aria-label="Foto 20"><img src="020.jpg" alt="Foto 20" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="021.jpg" data-id="021" aria-label="Foto 21"><img src="021.jpg" alt="Foto 21" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="022.jpg" data-id="022" aria-label="Foto 22"><img src="022.jpg" alt="Foto 22" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="023.jpg" data-id="023" aria-label="Foto 23"><img src="023.jpg" alt="Foto 23" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="024.jpg" data-id="024" aria-label="Foto 24"><img src="024.jpg" alt="Foto 24" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="025.jpg" data-id="025" aria-label="Foto 25"><img src="025.jpg" alt="Foto 25" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="026.jpg" data-id="026" aria-label="Foto 26"><img src="026.jpg" alt="Foto 26" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="027.jpg" data-id="027" aria-label="Foto 27"><img src="027.jpg" alt="Foto 27" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="028.jpg" data-id="028" aria-label="Foto 28"><img src="028.jpg" alt="Foto 28" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="029.jpg" data-id="029" aria-label="Foto 29"><img src="029.jpg" alt="Foto 29" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="030.jpg" data-id="030" aria-label="Foto 30"><img src="030.jpg" alt="Foto 30" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="031.jpg" data-id="031" aria-label="Foto 31"><img src="031.jpg" alt="Foto 31" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="032.jpg" data-id="032" aria-label="Foto 32"><img src="032.jpg" alt="Foto 32" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="033.jpg" data-id="033" aria-label="Foto 33"><img src="033.jpg" alt="Foto 33" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="034.jpg" data-id="034" aria-label="Foto 34"><img src="034.jpg" alt="Foto 34" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="035.jpg" data-id="035" aria-label="Foto 35"><img src="035.jpg" alt="Foto 35" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="036.jpg" data-id="036" aria-label="Foto 36"><img src="036.jpg" alt="Foto 36" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="037.jpg" data-id="037" aria-label="Foto 37"><img src="037.jpg" alt="Foto 37" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="038.jpg" data-id="038" aria-label="Foto 38"><img src="038.jpg" alt="Foto 38" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="039.jpg" data-id="039" aria-label="Foto 39"><img src="039.jpg" alt="Foto 39" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="040.jpg" data-id="040" aria-label="Foto 40"><img src="040.jpg" alt="Foto 40" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="041.jpg" data-id="041" aria-label="Foto 41"><img src="041.jpg" alt="Foto 41" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="042.jpg" data-id="042" aria-label="Foto 42"><img src="042.jpg" alt="Foto 42" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="043.jpg" data-id="043" aria-label="Foto 43"><img src="043.jpg" alt="Foto 43" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="044.jpg" data-id="044" aria-label="Foto 44"><img src="044.jpg" alt="Foto 44" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="045.jpg" data-id="045" aria-label="Foto 45"><img src="045.jpg" alt="Foto 45" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="046.jpg" data-id="046" aria-label="Foto 46"><img src="046.jpg" alt="Foto 46" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="047.jpg" data-id="047" aria-label="Foto 47"><img src="047.jpg" alt="Foto 47" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="048.jpg" data-id="048" aria-label="Foto 48"><img src="048.jpg" alt="Foto 48" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="049.jpg" data-id="049" aria-label="Foto 49"><img src="049.jpg" alt="Foto 49" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="050.jpg" data-id="050" aria-label="Foto 50"><img src="050.jpg" alt="Foto 50" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="051.jpg" data-id="051" aria-label="Foto 51"><img src="051.jpg" alt="Foto 51" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="052.jpg" data-id="052" aria-label="Foto 52"><img src="052.jpg" alt="Foto 52" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="053.jpg" data-id="053" aria-label="Foto 53"><img src="053.jpg" alt="Foto 53" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="054.jpg" data-id="054" aria-label="Foto 54"><img src="054.jpg" alt="Foto 54" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="055.jpg" data-id="055" aria-label="Foto 55"><img src="055.jpg" alt="Foto 55" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="056.jpg" data-id="056" aria-label="Foto 56"><img src="056.jpg" alt="Foto 56" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="057.jpg" data-id="057" aria-label="Foto 57"><img src="057.jpg" alt="Foto 57" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="058.jpg" data-id="058" aria-label="Foto 58"><img src="058.jpg" alt="Foto 58" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="059.jpg" data-id="059" aria-label="Foto 59"><img src="059.jpg" alt="Foto 59" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="060.jpg" data-id="060" aria-label="Foto 60"><img src="060.jpg" alt="Foto 60" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.4deg" data-full="061.jpg" data-id="061" aria-label="Foto 61"><img src="061.jpg" alt="Foto 61" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.8deg" data-full="062.jpg" data-id="062" aria-label="Foto 62"><img src="062.jpg" alt="Foto 62" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.6deg" data-full="063.jpg" data-id="063" aria-label="Foto 63"><img src="063.jpg" alt="Foto 63" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.2deg" data-full="064.gif" data-id="064" aria-label="Foto 64"><img src="064.gif" alt="Foto 64" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.0deg" data-full="065.jpg" data-id="065" aria-label="Foto 65"><img src="065.jpg" alt="Foto 65" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.4deg" data-full="066.jpg" data-id="066" aria-label="Foto 66"><img src="066.jpg" alt="Foto 66" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:1.5deg" data-full="067.jpg" data-id="067" aria-label="Foto 67"><img src="067.jpg" alt="Foto 67" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-0.9deg" data-full="068.jpg" data-id="068" aria-label="Foto 68"><img src="068.jpg" alt="Foto 68" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:0.2deg" data-full="069.jpg" data-id="069" aria-label="Foto 69"><img src="069.jpg" alt="Foto 69" loading="lazy" width="800" height="1000"></button>
+      <button type="button" class="tile" style="--tilt:-1.2deg" data-full="070.jpg" data-id="070" aria-label="Foto 70"><img src="070.jpg" alt="Foto 70" loading="lazy" width="800" height="1000"></button>
+  </div>
+</div>
+<dialog id="dlg">
+  <div class="lb">
+    <div class="lb-img"><img id="lbImg" alt=""></div>
+    <div class="lb-body">
+      <button type="button" class="btn" id="prevBtn">Anterior</button>
+      <button type="button" class="btn" id="closeBtn">Fechar</button>
+      <button type="button" class="btn" id="nextBtn">Seguinte</button>
+    </div>
+  </div>
+</dialog>
+<script>
+(function(){
+  const tiles=[...document.querySelectorAll('.tile')];
+  const dlg=document.getElementById('dlg');
+  const img=document.getElementById('lbImg');
+  let i=0;
+  function openAt(n){
+    i=(n+tiles.length)%tiles.length;
+    const t=tiles[i];
+    img.src=t.dataset.full;
+    img.alt=t.getAttribute('aria-label')||'';
+    dlg.showModal();
+  }
+  tiles.forEach((t,n)=>t.addEventListener('click',()=>openAt(n)));
+  document.getElementById('closeBtn').onclick=()=>dlg.close();
+  document.getElementById('prevBtn').onclick=()=>openAt(i-1);
+  document.getElementById('nextBtn').onclick=()=>openAt(i+1);
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  document.addEventListener('keydown',e=>{
+    if(!dlg.open)return;
+    if(e.key==='ArrowRight')openAt(i+1);
+    if(e.key==='ArrowLeft')openAt(i-1);
+    if(e.key==='Escape')dlg.close();
+  });
+})();
+</script>
+</body>
+</html>
